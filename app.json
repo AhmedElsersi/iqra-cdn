@@ -54,7 +54,7 @@
       "minBuild": 34,
       "latest": "1.4.0",
       "latestBuild": 35,
-      "force": false,
+      "force": true,
       "storeUrl": "https://apps.apple.com/us/app/%D8%A7%D9%82%D8%B1%D8%A3-%D9%88%D8%A7%D8%B1%D8%AA%D9%82/id6814146056"
     },
     "notes": {
